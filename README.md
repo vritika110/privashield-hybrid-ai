@@ -2,6 +2,10 @@
 ### Confidential Document & Note Intelligence with Firebase AI Logic Hybrid Inference
 Built for the **#BuildHybridAI** Hackathon.
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-privashield--hybrid--ai.vercel.app-10b981?style=for-the-badge&logo=vercel&logoColor=white)](https://privashield-hybrid-ai.vercel.app/)
+
+🔗 **Live Production Deployment**: [https://privashield-hybrid-ai.vercel.app/](https://privashield-hybrid-ai.vercel.app/)
+
 ---
 
 ## 🌟 Value Proposition
@@ -91,7 +95,7 @@ VITE_FIREBASE_APP_ID=1:123456789012:web:abcdef123456
 VITE_FIREBASE_APPCHECK_DEBUG_TOKEN=true
 ```
 
-> **Note for Hackathon Judges**: Even if you run the app before configuring a Firebase project, PrivaShield includes an integrated resilient demo engine allowing you to immediately explore all UI controls, presets, and source badge toggles out of the box!
+> **Note for Hackathon Judges**: You can immediately test the live production app at [https://privashield-hybrid-ai.vercel.app/](https://privashield-hybrid-ai.vercel.app/) without any manual setup! Even locally without a Firebase project, PrivaShield includes an integrated resilient demo engine allowing you to explore all UI controls, presets, and source badge toggles out of the box.
 
 ### 4. Run Development Server
 ```bash
@@ -108,7 +112,7 @@ To see the **⚡ ON_DEVICE** badge trigger directly from your local hardware:
 2. Navigate to `chrome://flags/#prompt-api-for-gemini-nano` and set it to **Enabled**.
 3. Navigate to `chrome://flags/#optimization-guide-on-device-model` and set it to **Enabled BypassPerfRequirement**.
 4. Relaunch Chrome.
-5. In PrivaShield AI, select **Prefer On-Device** or **Strict On-Device Only** and click **Run Hybrid AI**. The live badge will light up with `⚡ ON-DEVICE AI (Gemini Nano)`.
+5. In PrivaShield AI (either on the [Live Demo](https://privashield-hybrid-ai.vercel.app/) or locally), select **Prefer On-Device** or **Strict On-Device Only** and click **Run Hybrid AI**. The live badge will light up with `⚡ ON-DEVICE AI (Gemini Nano)`.
 
 ---
 
